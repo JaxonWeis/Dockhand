@@ -12,7 +12,6 @@ services:
     ports:
       - 8000:8000
     restart: unless-stopped
-    network_mode: bridge
     healthcheck:
       test: ["CMD", "curl", "-f", "http://localhost:8000"]
       interval: 1m
